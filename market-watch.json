@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-11-29T23:11:50+00:00",
+  "generatedAt": "2026-11-30T17:06:24+00:00",
   "recalls": [
     {
       "type": "recall",
@@ -18,43 +18,12 @@
   ],
   "prices": [],
   "shortages": [],
-  "supply": [
-    {
-      "type": "supply",
-      "id": "franceagrimer:2026-11-02:carottes et poireaux",
-      "title": "Carottes et poireaux",
-      "description": "Disponibilités inférieures aux niveaux habituels · note mensuelle",
-      "date": "2026-11-02",
-      "url": "https://www.franceagrimer.fr/chiffre-et-analyses-economiques/note-de-conjoncture-mensuelle-fruits-legumes-et-pommes-de-terre",
-      "source": "FranceAgriMer",
-      "label": "Offre réduite"
-    },
-    {
-      "type": "supply",
-      "id": "franceagrimer:2026-11-02:pommes",
-      "title": "Pommes",
-      "description": "Disponibilités limitées signalées dans la note mensuelle",
-      "date": "2026-11-02",
-      "url": "https://www.franceagrimer.fr/chiffre-et-analyses-economiques/note-de-conjoncture-mensuelle-fruits-legumes-et-pommes-de-terre",
-      "source": "FranceAgriMer",
-      "label": "Offre réduite"
-    },
-    {
-      "type": "supply",
-      "id": "franceagrimer:2026-11-02:noix",
-      "title": "Noix",
-      "description": "Récoltes pénalisées par la chaleur et la sécheresse",
-      "date": "2026-11-02",
-      "url": "https://www.franceagrimer.fr/chiffre-et-analyses-economiques/note-de-conjoncture-mensuelle-fruits-legumes-et-pommes-de-terre",
-      "source": "FranceAgriMer",
-      "label": "Récolte affectée"
-    }
-  ],
+  "supply": [],
   "water": [],
   "checks": {
-    "recalls": "2026-11-29T23:11:50+00:00",
+    "recalls": "2026-11-30T17:06:24+00:00",
     "prices": null,
     "shortages": null,
-    "supply": "2026-11-29T23:11:50+00:00"
+    "supply": "2026-11-30T17:06:24+00:00"
   }
 }
