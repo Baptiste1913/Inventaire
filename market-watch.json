@@ -1,7 +1,20 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-02T09:08:04+00:00",
+  "generatedAt": "2026-12-03T13:35:04+00:00",
   "recalls": [
+    {
+      "type": "recall",
+      "id": "2026-12-0004",
+      "title": "mélange salade la croquante",
+      "description": "daco bello · dépassement des limites autorisées de pesticides",
+      "date": "2026-12-02",
+      "url": "https://rappel.conso.gouv.fr/fiche-rappel/24229/interne",
+      "source": "RappelConso",
+      "distributors": "carrefour¤intermarché¤leclerc¤système u",
+      "brand": "daco bello",
+      "packaging": "sachet de 125g",
+      "scope": "u"
+    },
     {
       "type": "recall",
       "id": "2026-11-0168",
@@ -21,9 +34,9 @@
   "supply": [],
   "water": [],
   "checks": {
-    "recalls": "2026-12-02T09:08:04+00:00",
+    "recalls": "2026-12-03T13:35:04+00:00",
     "prices": null,
     "shortages": null,
-    "supply": "2026-12-02T09:08:04+00:00"
+    "supply": "2026-12-03T13:35:04+00:00"
   }
 }
