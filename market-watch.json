@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-08T05:42:52+00:00",
+  "generatedAt": "2026-12-08T22:27:55+00:00",
   "recalls": [
     {
       "type": "recall",
@@ -86,9 +86,9 @@
   "supply": [],
   "water": [],
   "checks": {
-    "recalls": "2026-12-08T05:42:52+00:00",
+    "recalls": "2026-12-08T22:27:55+00:00",
     "prices": null,
     "shortages": null,
-    "supply": "2026-12-08T05:42:52+00:00"
+    "supply": "2026-12-08T22:27:55+00:00"
   }
 }
