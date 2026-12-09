@@ -1,7 +1,20 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-08T22:27:55+00:00",
+  "generatedAt": "2026-12-09T19:06:08+00:00",
   "recalls": [
+    {
+      "type": "recall",
+      "id": "2026-12-0112",
+      "title": "legumes cuisines",
+      "description": "les garçons bouchers · défaut de fabrication, défaut d'étanchéité (ex: micro fuites, thermoscellage défectueux) ou anomalies de conditionnement",
+      "date": "2026-12-09",
+      "url": "https://rappel.conso.gouv.fr/fiche-rappel/24341/interne",
+      "source": "RappelConso",
+      "distributors": "les garçons bouchers",
+      "brand": "les garçons bouchers",
+      "packaging": "bocal droit 850 ml¤bocal droit 580 ml¤",
+      "scope": "supplier"
+    },
     {
       "type": "recall",
       "id": "2026-12-0031",
@@ -86,9 +99,9 @@
   "supply": [],
   "water": [],
   "checks": {
-    "recalls": "2026-12-08T22:27:55+00:00",
+    "recalls": "2026-12-09T19:06:08+00:00",
     "prices": null,
     "shortages": null,
-    "supply": "2026-12-08T22:27:55+00:00"
+    "supply": "2026-12-09T19:06:08+00:00"
   }
 }
