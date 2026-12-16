@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-14T22:55:05+00:00",
+  "generatedAt": "2026-12-16T01:21:34+00:00",
   "recalls": [
     {
       "type": "recall",
@@ -27,58 +27,6 @@
       "brand": "les garçons bouchers",
       "packaging": "bocal droit 850 ml¤bocal droit 580 ml¤",
       "scope": "supplier"
-    },
-    {
-      "type": "recall",
-      "id": "2026-12-0031",
-      "title": "légumes d'été poêlés et tomates cerises",
-      "description": "la fleur aux becs · défaut de fabrication, défaut d'étanchéité (ex: micro fuites, thermoscellage défectueux) ou anomalies de conditionnement",
-      "date": "2026-12-04",
-      "url": "https://rappel.conso.gouv.fr/fiche-rappel/24258/interne",
-      "source": "RappelConso",
-      "distributors": "la fleur aux becs",
-      "brand": "la fleur aux becs",
-      "packaging": "pots 500g",
-      "scope": "supplier"
-    },
-    {
-      "type": "recall",
-      "id": "2026-12-0030",
-      "title": "poêlée de légumes d'été",
-      "description": "la fleur aux becs · défaut de fabrication, défaut d'étanchéité (ex: micro fuites, thermoscellage défectueux) ou anomalies de conditionnement",
-      "date": "2026-12-04",
-      "url": "https://rappel.conso.gouv.fr/fiche-rappel/24257/interne",
-      "source": "RappelConso",
-      "distributors": "la fleur aux becs",
-      "brand": "la fleur aux becs",
-      "packaging": "pots de 500g",
-      "scope": "supplier"
-    },
-    {
-      "type": "recall",
-      "id": "2026-12-0032",
-      "title": "coulis de tomates aux légumes d'été",
-      "description": "la fleur aux becs · défaut de fabrication, défaut d'étanchéité (ex: micro fuites, thermoscellage défectueux) ou anomalies de conditionnement",
-      "date": "2026-12-04",
-      "url": "https://rappel.conso.gouv.fr/fiche-rappel/24259/interne",
-      "source": "RappelConso",
-      "distributors": "la fleur aux becs",
-      "brand": "la fleur aux becs",
-      "packaging": "",
-      "scope": "supplier"
-    },
-    {
-      "type": "recall",
-      "id": "2026-12-0033",
-      "title": "tomates cerises nature",
-      "description": "la fleur aux becs · défaut de fabrication, défaut d'étanchéité (ex: micro fuites, thermoscellage défectueux) ou anomalies de conditionnement",
-      "date": "2026-12-04",
-      "url": "https://rappel.conso.gouv.fr/fiche-rappel/24260/interne",
-      "source": "RappelConso",
-      "distributors": "la fleur aux becs",
-      "brand": "la fleur aux becs",
-      "packaging": "",
-      "scope": "supplier"
     }
   ],
   "prices": [],
@@ -86,9 +34,9 @@
   "supply": [],
   "water": [],
   "checks": {
-    "recalls": "2026-12-14T22:55:05+00:00",
+    "recalls": "2026-12-16T01:21:34+00:00",
     "prices": null,
     "shortages": null,
-    "supply": "2026-12-14T22:55:05+00:00"
+    "supply": "2026-12-16T01:21:34+00:00"
   }
 }
