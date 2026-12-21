@@ -1,29 +1,15 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-20T20:36:16+00:00",
-  "recalls": [
-    {
-      "type": "recall",
-      "id": "2026-12-0136",
-      "title": "cépes de sologne et tartinade de cépes",
-      "description": "délices de sologne · défaut de fabrication, défaut d'étanchéité (ex: micro fuites, thermoscellage défectueux) ou anomalies de conditionnement",
-      "date": "2026-12-10",
-      "url": "https://rappel.conso.gouv.fr/fiche-rappel/24365/interne",
-      "source": "RappelConso",
-      "distributors": "covifruit - olivet¤epicerie entre nous et blois - ¤art et gourmandise - salbris¤ferme du lieu neuf - romorantin¤ferme des poulardieres - thoury¤station eni - chomont ¤epicerie st marie - sully/loire¤epicerie chez jen - muides/loire",
-      "brand": "délices de sologne",
-      "packaging": "pot en verre 750g et terrine 185g",
-      "scope": "supplier"
-    }
-  ],
+  "generatedAt": "2026-12-21T13:13:22+00:00",
+  "recalls": [],
   "prices": [],
   "shortages": [],
   "supply": [],
   "water": [],
   "checks": {
-    "recalls": "2026-12-20T20:36:16+00:00",
+    "recalls": "2026-12-21T13:13:22+00:00",
     "prices": null,
     "shortages": null,
-    "supply": "2026-12-20T20:36:16+00:00"
+    "supply": "2026-12-21T13:13:22+00:00"
   }
 }
