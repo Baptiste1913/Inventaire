@@ -1,15 +1,29 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-23T12:28:02+00:00",
-  "recalls": [],
+  "generatedAt": "2026-12-23T21:59:22+00:00",
+  "recalls": [
+    {
+      "type": "recall",
+      "id": "2026-12-0250",
+      "title": "parepous 180g et 200g",
+      "description": "delices de guyane · défaut de fabrication, défaut d'étanchéité (ex: micro fuites, thermoscellage défectueux) ou anomalies de conditionnement",
+      "date": "2026-12-23",
+      "url": "https://rappel.conso.gouv.fr/fiche-rappel/24483/interne",
+      "source": "RappelConso",
+      "distributors": "cf : liste des points de vente",
+      "brand": "delices de guyane",
+      "packaging": "pot de verre en format 180g ou 200g",
+      "scope": "supplier"
+    }
+  ],
   "prices": [],
   "shortages": [],
   "supply": [],
   "water": [],
   "checks": {
-    "recalls": "2026-12-23T12:28:02+00:00",
+    "recalls": "2026-12-23T21:59:22+00:00",
     "prices": null,
     "shortages": null,
-    "supply": "2026-12-23T12:28:02+00:00"
+    "supply": "2026-12-23T21:59:22+00:00"
   }
 }
